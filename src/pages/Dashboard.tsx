@@ -43,7 +43,6 @@ export default function SubledgerDashboardPage() {
           <h1 className="text-3xl font-bold tracking-tight flex items-center gap-2">
             <Landmark className="h-8 w-8 text-slate-800" /> OmniLedger Core
           </h1>
-          <p className="text-muted-foreground mt-1">Central subledger workspace. Current base parameter yield: <strong>{globalRate.toFixed(2)}% p.a.</strong></p>
         </div>
         <div className="flex gap-3">
           {/* 🟢 Main Global Actions map here */}
